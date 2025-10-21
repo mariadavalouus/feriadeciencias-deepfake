@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>deepfake⋆˙⟡ — Información y regulación</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">deepfake⋆˙⟡</h1>
+      <nav class="nav">
+        <button id="themeToggle" aria-label="Cambiar tema">🌗</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>¿Qué es un deepfake?</h2>
+      <p>
+        Un <strong>deepfake</strong> es una técnica que utiliza inteligencia artificial para crear
+        videos, audio o imágenes sintéticas que parecen reales. Estas técnicas pueden mejorar la creatividad
+        pero también pueden utilizarse para desinformación, suplantación o violación de privacidad.
+      </p>
+      <div class="cta-row">
+        <button id="learnMore">Aprender más</button>
+        <button id="reportBtn">Reportar sospecha</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Beneficios potenciales</h3>
+        <ul>
+          <li>Producción creativa (cine, arte, entretenimiento).</li>
+          <li>Restauración de material audiovisual histórico.</li>
+          <li>Herramientas educativas y accesibilidad (sintetizar voces).</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Riesgos principales</h3>
+        <ul>
+          <li>Desinformación y manipulación política.</li>
+          <li>Suplantación de identidad y fraude.</li>
+          <li>Daño reputacional y violaciones de privacidad.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Por qué se debe regular</h3>
+        <p>
+          La regulación moderada busca equilibrar la innovación con la protección de derechos fundamentales:
+        transparencia, responsabilidad, consentimiento y reparación ante daños.
+      </p>
+      </article>
+    </section>
+
+    <section class="accordion" id="accordion">
+      <h2>Secciones clave</h2>
+
+      <div class="item">
+        <button class="trigger">Transparencia y etiquetado</button>
+        <div class="panel">
+          <p>
+            Es recomendable exigir que contenido sintético sea claramente etiquetado como tal,
+            especialmente en contextos políticos, comerciales y periodísticos.
+          </p>
+        </div>
+      </div>
+
+      <div class="item">
+        <button class="trigger">Consentimiento y privacidad</button>
+        <div class="panel">
+          <p>
+            Usar la imagen, voz o identidad de una persona sin su consentimiento debe estar restringido
+            y sancionado cuando cause daños.
+          </p>
+        </div>
+      </div>
+
+      <div class="item">
+        <button class="trigger">Responsabilidad y transparencia de modelos</button>
+        <div class="panel">
+          <p>
+            Las empresas que desarrollan o suministran modelos deberían mantener registros básicos,
+            permitir auditorías y facilitar mecanismos de denuncia y reparación.
+          </p>
+        </div>
+      </div>
+
+      <div class="item">
+        <button class="trigger">Medidas técnicas</button>
+        <div class="panel">
+          <p>
+            Fomentar el desarrollo y uso de detectores, marcas digitales y firmas de contenido para mitigar daños.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="resources">
+      <h2>Recursos y buenas prácticas</h2>
+      <ul>
+        <li>Educar al público sobre verificación de fuentes.</li>
+        <li>Políticas internas en plataformas para manejo rápido de denuncias.</li>
+        <li>Apoyar investigación en detección y mitigación.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>Creado con fines informativos — Promueve el uso ético y la regulación responsable.</p>
+      <small>Incluye demostración interactiva; no genera ni distribuye deepfakes.</small>
+    </footer>
+  </main>
+
+  <!-- Modal report -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Cerrar">✕</button>
+      <h3 id="modalTitle">Reportar sospecha de deepfake</h3>
+      <p>Este formulario simula una denuncia. No envía datos a servidores.</p>
+      <form id="reportForm">
+        <label>
+          URL o descripción breve:
+          <input type="text" id="reportUrl" placeholder="https://..." required />
+        </label>
+        <label>
+          Razón:
+          <select id="reason" required>
+            <option value="">Selecciona...</option>
+            <option value="desinformacion">Desinformación</option>
+            <option value="suplantacion">Suplantación</option>
+            <option value="privacidad">Violación de privacidad</option>
+            <option value="otro">Otro</option>
+          </select>
+        </label>
+        <label>
+          Tu correo (opcional):
+          <input type="email" id="reportEmail" placeholder="tú@correo.com" />
+        </label>
+        <div class="form-actions">
+          <button type="submit">Generar reporte (simulado)</button>
+        </div>
+      </form>
+      <pre id="reportOutput" class="report-output" hidden></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
